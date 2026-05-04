@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lorax MC | Premium Minecraft SMP</title>
+    <meta name="description" content="Welcome to Lorax MC, a premium Minecraft SMP with a strict economy, tiered events, and deep community progression.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Lorax <span>MC</span></div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#how-to-play">How to Play</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#economy">Economy</a></li>
+            <li><a href="#dimensions">Dimensions</a></li>
+            <li><a href="#plugins">Plugins</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="home">
+        <!-- Video Background Placeholder -->
+        <div class="video-container">
+            <video autoplay loop muted playsinline class="bg-video">
+                <!-- Drop your video file here and uncomment -->
+                <!-- <source src="assets/background.mp4" type="video/mp4"> -->
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+
+        <div class="hero-content fade-in-up">
+            <h1 class="bold-headline">FORGE YOUR<br><span class="text-accent">LEGACY</span></h1>
+            <p class="hero-sub">A meticulously balanced 1.21.11 SMP experience.</p>
+            <a href="#about" class="cta-btn">Discover the Server</a>
+        </div>
+        
+        <div class="hero-character slide-in-right">
+            <img src="assets/char_nobg.png" alt="Lorax MC Character">
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section-container scroll-animate">
+            <div class="section-header">
+                <h2>Server <span class="text-accent">Context</span></h2>
+                <p>Designed for longevity. Built for community.</p>
+            </div>
+            <div class="grid-2">
+                <div class="card glass">
+                    <h3>Core Philosophy</h3>
+                    <p>Our core goal is to prevent competitive players from speedrunning progression and quitting. We maximize the server lifespan through time-gating dimensions and community-focused events.</p>
+                </div>
+                <div class="card glass">
+                    <h3>Technical Specs</h3>
+                    <ul>
+                        <li><strong>Platform:</strong> Paper 1.21.11 SMP</li>
+                        <li><strong>Player Cap:</strong> 10 Tight-Knit Players</li>
+                        <li><strong>World:</strong> 15k Pre-generated Border</li>
+                        <li><strong>Performance:</strong> Optimized for low-lag & low-entity count</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="how-to-play" class="section-container scroll-animate">
+            <div class="section-header">
+                <h2>How to <span class="text-accent">Play</span></h2>
+                <p>Everything you need to know to join and thrive on Lorax MC.</p>
+            </div>
+            
+            <!-- 1. Join Server -->
+            <div class="card glass mb-2">
+                <h3>1. Join the Server</h3>
+                <ul>
+                    <li><strong>Discord:</strong> <a href="https://discord.gg/vHUErWBzJk" class="text-accent" target="_blank" style="text-decoration: underline;">Join our Discord</a> (You must contact an admin to be whitelisted before joining)</li>
+                    <li><strong>Server IP:</strong> <code>user-wing.gl.joinmc.link</code></li>
+                    <li><strong>Version:</strong> Minecraft 1.21.11 (Fabric Loader)</li>
+                    <li><strong>Mandatory Mods:</strong> Fabric API & Client ID (required to prevent cheating).</li>
+                </ul>
+            </div>
+
+            <!-- 2. Link Discord -->
+            <div class="card glass mb-2">
+                <h3>2. Link Your Discord</h3>
+                <p>When you first log in, the server will ask you to link your Minecraft account with your Discord account.</p>
+                <ul style="margin-top: 0.5rem;">
+                    <li>The server will display a <strong>4-digit code</strong> on your screen.</li>
+                    <li>Open the Discord server and find the bot named <strong class="text-accent">Lorax MC</strong>.</li>
+                    <li>Send a Direct Message (DM) to the bot containing exactly that 4-digit code to complete the link and gain full access.</li>
+                </ul>
+            </div>
+
+            <!-- 3. Commands -->
+            <div class="card glass mb-2">
+                <h3>3. Essential Commands</h3>
+                <div class="grid-2">
+                    <div>
+                        <h4>Navigation</h4>
+                        <ul style="margin-top: 0.5rem;">
+                            <li><code>/spawn</code> - Teleport to the server spawn (3s warmup).</li>
+                            <li><code>/sethome</code> & <code>/home</code> - Save and return to your base (Max 3).</li>
+                            <li><code>/tpa &lt;player&gt;</code> - Request to teleport to a player.</li>
+                            <li><code>/tpaccept</code> - Accept a teleport request.</li>
+                            <li><code>/warp</code> - View available public warps.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>Economy & Jobs</h4>
+                        <ul style="margin-top: 0.5rem;">
+                            <li><code>/bal</code> & <code>/baltop</code> - Check your balance or the leaderboard.</li>
+                            <li><code>/pay &lt;player&gt; &lt;amount&gt;</code> - Send money to someone.</li>
+                            <li><code>/jobs browse</code> - View and join available jobs.</li>
+                            <li><code>/jobs stats</code> - Check your current job levels.</li>
+                            <li><code>/jobs leave</code> - Quit a current job.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid-2">
+                <!-- 4. Chest Shop -->
+                <div class="card glass">
+                    <h3>4. Chest Shops</h3>
+                    <p style="margin-bottom: 1rem;">Buy plots in the Shopping District to create your own stores. To create a shop, place a chest and right-click it with a sign. (Note: 5% tax applies to all sales).</p>
+                    <div class="code-block">
+                        <strong>Sign Format:</strong><br><br>
+                        Line 1: <code>[Leave Blank]</code> (Auto fills IGN)<br>
+                        Line 2: <code>64</code> (Quantity)<br>
+                        Line 3: <code>B 10 : S 8</code> (Buy : Sell prices)<br>
+                        Line 4: <code>DIAMOND</code> (Item name or ? to auto-detect)
+                    </div>
+                </div>
+
+                <!-- 5. Jobs Reborn -->
+                <div class="card glass">
+                    <h3>5. Jobs Reborn</h3>
+                    <p style="margin-bottom: 1rem;">Earn your living in Lorax MC. Use <code>/jobs browse</code> to find a profession. Players can hold a maximum of 1 job to force specialization.</p>
+                    <p>Each job has a strict daily income limit (capped at $300/day) to prevent market dominance. Work hard and claim your spot on the /baltop!</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="events" class="section-container scroll-animate">
+            <div class="section-header">
+                <h2>The <span class="text-accent">Event System</span></h2>
+                <p>Three phases of dynamic community engagement.</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-phase glass">
+                    <div class="phase-title">
+                        <h3>Phase 1: Early Game</h3>
+                        <span>Weeks 1-3 | Overworld Only</span>
+                    </div>
+                    <ul class="event-list">
+                        <li><strong>Fishing Derby:</strong> 30-min event. Score points per catch type. Best 3 catches win!</li>
+                        <li><strong>Iron Bracket PvP:</strong> 1v1 Tournament with identical iron kits.</li>
+                        <li><strong>Cartographer's Race:</strong> First to fill a Level 4 map wins.</li>
+                        <li><strong>Starter House Showcase:</strong> 5-day build contest using Overworld materials.</li>
+                        <li><strong>Breadwinner Challenge:</strong> 48-hour Jobs Reborn XP race.</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-phase glass">
+                    <div class="phase-title">
+                        <h3>Phase 2: Mid Game</h3>
+                        <span>Weeks 4-8 | Nether Open</span>
+                    </div>
+                    <ul class="event-list">
+                        <li><strong>Nether Run:</strong> Race to retrieve 5 blaze rods.</li>
+                        <li><strong>Shopping District Build-Off:</strong> 48-hour shop design contest.</li>
+                        <li><strong>Merchant of the Month:</strong> Highest revenue shop wins premium plot.</li>
+                        <li><strong>Infrastructure Vote:</strong> Community votes on the next public build project.</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-phase glass">
+                    <div class="phase-title">
+                        <h3>Phase 3: Late Game</h3>
+                        <span>End Unlocked</span>
+                    </div>
+                    <ul class="event-list">
+                        <li><strong>Elytra Grand Prix:</strong> Static elytra course with monthly records.</li>
+                        <li><strong>Dragon Egg Auction:</strong> Bidding war for the singular dragon egg.</li>
+                        <li><strong>Legacy Build:</strong> Server-wide collaborative mega-build.</li>
+                        <li><strong>Netherite League:</strong> Monthly ranked PvP ladder.</li>
+                        <li><strong>State of the Server:</strong> Monthly gathering for awards and stats.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="economy" class="section-container scroll-animate">
+            <div class="section-header">
+                <h2>Strict <span class="text-accent">Economy</span></h2>
+                <p>A balanced, Netherite-based virtual economy.</p>
+            </div>
+            <div class="grid-3">
+                <div class="card glass">
+                    <div class="card-icon">💼</div>
+                    <h3>Job Limits</h3>
+                    <p>Players hold a max of 1 job. A strict daily income cap ($300/day across all professions) prevents market dominance and forces specialization.</p>
+                </div>
+                <div class="card glass">
+                    <div class="card-icon">📉</div>
+                    <h3>Shop Tax</h3>
+                    <p>A 5% tax on all ChestShop transactions acts as a money sink, preventing hyperinflation while keeping trading viable.</p>
+                </div>
+                <div class="card glass">
+                    <div class="card-icon">🏦</div>
+                    <h3>Community Chest</h3>
+                    <p>Taxes route to a shared fund used for event prizes and dimension unlock drives. Fully transparent via Discord.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="dimensions" class="section-container scroll-animate">
+            <div class="section-header">
+                <h2>Dimension <span class="text-accent">Gates</span></h2>
+                <p>Unlock the universe together.</p>
+            </div>
+            <div class="gate-container">
+                <div class="gate-card glass nether-gate">
+                    <div class="gate-overlay"></div>
+                    <div class="gate-content">
+                        <h3>The Nether Gate</h3>
+                        <p>Community pools <strong>$6,000–$8,000</strong> to unlock the gateway. Top donors receive early access and the legendary "Nether Pioneer" title.</p>
+                    </div>
+                </div>
+                <div class="gate-card glass end-gate">
+                    <div class="gate-overlay"></div>
+                    <div class="gate-content">
+                        <h3>The End Gate</h3>
+                        <p>Unlocks when <strong>6 active shops</strong> are stocked AND total server economy hits <strong>$25,000</strong>. Triggers a 7-day countdown to the final frontier.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="plugins" class="section-container scroll-animate">
+            <div class="section-header">
+                <h2>Powered By <span class="text-accent">Plugins</span></h2>
+                <p>The architecture of a perfect SMP.</p>
+            </div>
+            <div class="plugin-tags">
+                <span class="tag glass">Vault</span>
+                <span class="tag glass">WorldEdit</span>
+                <span class="tag glass">LuckPerms</span>
+                <span class="tag glass">EssentialsX</span>
+                <span class="tag glass">WorldGuard</span>
+                <span class="tag glass">Jobs Reborn</span>
+                <span class="tag glass">ChestShop</span>
+                <span class="tag glass">PlaceholderAPI</span>
+                <span class="tag glass">FastBoard</span>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <h2>Lorax <span class="text-accent">MC</span></h2>
+            <p>&copy; 2026 Lorax MC. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
